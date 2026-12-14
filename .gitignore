@@ -1,0 +1,19 @@
+# Exports from the panel can contain passwords, login cookies and other secrets.
+# Never commit them.
+outbound-*.json
+
+# Packaged builds
+*.zip
+*.crx
+*.pem
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Dependencies (if you ever add a build step)
+node_modules/
